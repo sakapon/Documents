@@ -67,6 +67,7 @@
 - SQL Server
   - [SQL Server 2025 Enterprise Developer](https://www.microsoft.com/en/sql-server/sql-server-downloads)
   - [SQL Server Management Studio 22](https://learn.microsoft.com/ja-jp/ssms/install/install)
+    - コード ツール
   - [AdventureWorks サンプル データベース](https://learn.microsoft.com/ja-jp/sql/samples/adventureworks-install-configure) (AdventureWorks2025.bak)
 - PowerShell
   - `Set-ExecutionPolicy RemoteSigned` (管理者権限で)
@@ -80,6 +81,7 @@
   - Claude Code
   - C# Dev Kit
   - Markdown All in One
+  - SQL Server
   - SQLite Viewer
   - Python
 - [Python](https://www.python.org/downloads/)
