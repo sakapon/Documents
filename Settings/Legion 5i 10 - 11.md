@@ -64,6 +64,10 @@
   - 垂直スクロールバー モード: マップモード
   - ソースの概要の幅: ナロー
   - [Build Release](https://sakapon.wordpress.com/2018/08/20/external-tools-build/)
+- SQL Server
+  - [SQL Server 2025 Enterprise Developer](https://www.microsoft.com/en/sql-server/sql-server-downloads)
+  - [SQL Server Management Studio 22](https://learn.microsoft.com/ja-jp/ssms/install/install)
+  - [AdventureWorks サンプル データベース](https://learn.microsoft.com/ja-jp/sql/samples/adventureworks-install-configure) (AdventureWorks2025.bak)
 - PowerShell
   - `Set-ExecutionPolicy RemoteSigned` (管理者権限で)
 - PowerShell 7 (pwsh)
