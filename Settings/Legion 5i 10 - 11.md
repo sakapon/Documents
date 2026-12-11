@@ -66,6 +66,8 @@
   - [Build Release](https://sakapon.wordpress.com/2018/08/20/external-tools-build/)
 - PowerShell
   - `Set-ExecutionPolicy RemoteSigned` (管理者権限で)
+- PowerShell 7 (pwsh)
+  - `winget install Microsoft.PowerShell`
 - .NET Tools
   - `dotnet tool install -g dotnet-script`
 - [Visual Studio Code](https://code.visualstudio.com/)
